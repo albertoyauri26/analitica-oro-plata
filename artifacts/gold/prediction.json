@@ -1,6 +1,6 @@
 {
   "metal": "gold",
-  "generated_at": "2026-12-15T09:21:43.445910+00:00",
+  "generated_at": "2026-12-16T05:30:21.493793+00:00",
   "origin": "2026-11-30",
   "target_month": "2026-12-31",
   "source_price_month": "2026-10-31",
@@ -25,65 +25,67 @@
   "rules": "Heurística académica v1; no calibrada con pérdidas financieras.",
   "news_context": {
     "metal": "gold",
-    "as_of": "2026-12-15T09:21:43.358252+00:00",
+    "as_of": "2026-12-16T05:30:21.446682+00:00",
     "window_days": 31,
     "requested": 5,
     "selected": 5,
-    "analyzed": 0,
-    "relevant": 0,
-    "pending": 5,
+    "analyzed": 2,
+    "relevant": 2,
+    "pending": 3,
     "missing_articles": 0,
-    "mean_sentiment": null,
-    "tone": "Sin dato",
+    "mean_sentiment": -1.0,
+    "tone": "Negativo",
     "news_ids": [
-      "d65ee04d8e24b341b2f96d005ce85bdc43637389b2296a16493c451052b7ba11",
-      "ebe0c9db91110c439c64da3bedd8ca0e23980f4027d2752d801a13fcb6fb3211",
-      "ad1c33aa5030090a8801fcab31e38866097fad6ea90334b353963cdb907a01e1",
-      "bbb42557a9a47eae0f1d820c11e3c9356738e74021157100994c8c14469ca942",
-      "0507a910fe050fc53bdd6759ea80707b727b9aaa7a3ef1312ca20ab5a2c193db"
+      "5ba3ef9af06953cf09b73a966bee02496f600ee5a2259b1481b2219e4ce2be8f",
+      "ffa7b13788fef1137ac423e0d50176781bfcf13a013d81f9c12d7fb25cf8b67d",
+      "bc5cb34dc9d52103f55b31a15b3172e82ad05dd5f6ef0f194c19d85947a60225",
+      "dca1f178151775e7b63b481b4ad35667422ff615723d1a57f5c2af50f1c01017",
+      "e92b08cc502d4c56bdb483b35a0a755f902eae0d5a5eb7622417dd1ffaecaaea"
     ],
-    "providers": {},
+    "providers": {
+      "ministral-14b-2512": 2
+    },
     "article_audit": [
       {
-        "id": "d65ee04d8e24b341b2f96d005ce85bdc43637389b2296a16493c451052b7ba11",
-        "published_at": "2026-12-15T05:57:14+00:00",
-        "fetched_at": "2026-12-15T09:21:32.037907+00:00",
+        "id": "5ba3ef9af06953cf09b73a966bee02496f600ee5a2259b1481b2219e4ce2be8f",
+        "published_at": "2026-12-16T04:26:04+00:00",
+        "fetched_at": "2026-12-16T05:30:10.161271+00:00",
+        "analyzed_at": "2026-12-16T05:30:15.625794+00:00",
+        "relevant": true,
+        "score": -1.0,
+        "provider": "ministral-14b-2512"
+      },
+      {
+        "id": "ffa7b13788fef1137ac423e0d50176781bfcf13a013d81f9c12d7fb25cf8b67d",
+        "published_at": "2026-12-15T22:35:04+00:00",
+        "fetched_at": "2026-12-16T05:30:10.161271+00:00",
+        "analyzed_at": "2026-12-16T05:30:19.654447+00:00",
+        "relevant": true,
+        "score": -1.0,
+        "provider": "ministral-14b-2512"
+      },
+      {
+        "id": "bc5cb34dc9d52103f55b31a15b3172e82ad05dd5f6ef0f194c19d85947a60225",
+        "published_at": "2026-12-15T22:30:03+00:00",
+        "fetched_at": "2026-12-16T05:30:10.161271+00:00",
         "analyzed_at": null,
         "relevant": null,
         "score": null,
         "provider": null
       },
       {
-        "id": "ebe0c9db91110c439c64da3bedd8ca0e23980f4027d2752d801a13fcb6fb3211",
-        "published_at": "2026-12-14T21:54:55+00:00",
-        "fetched_at": "2026-12-15T09:21:32.037907+00:00",
+        "id": "dca1f178151775e7b63b481b4ad35667422ff615723d1a57f5c2af50f1c01017",
+        "published_at": "2026-12-15T22:12:48+00:00",
+        "fetched_at": "2026-12-16T05:30:10.161271+00:00",
         "analyzed_at": null,
         "relevant": null,
         "score": null,
         "provider": null
       },
       {
-        "id": "ad1c33aa5030090a8801fcab31e38866097fad6ea90334b353963cdb907a01e1",
-        "published_at": "2026-12-14T21:04:00+00:00",
-        "fetched_at": "2026-12-15T09:21:32.037907+00:00",
-        "analyzed_at": null,
-        "relevant": null,
-        "score": null,
-        "provider": null
-      },
-      {
-        "id": "bbb42557a9a47eae0f1d820c11e3c9356738e74021157100994c8c14469ca942",
-        "published_at": "2026-12-14T21:00:08+00:00",
-        "fetched_at": "2026-12-15T09:21:32.037907+00:00",
-        "analyzed_at": null,
-        "relevant": null,
-        "score": null,
-        "provider": null
-      },
-      {
-        "id": "0507a910fe050fc53bdd6759ea80707b727b9aaa7a3ef1312ca20ab5a2c193db",
-        "published_at": "2026-12-14T15:55:24+00:00",
-        "fetched_at": "2026-12-15T09:21:32.037907+00:00",
+        "id": "e92b08cc502d4c56bdb483b35a0a755f902eae0d5a5eb7622417dd1ffaecaaea",
+        "published_at": "2026-12-15T18:31:06+00:00",
+        "fetched_at": "2026-12-16T05:30:10.161271+00:00",
         "analyzed_at": null,
         "relevant": null,
         "score": null,
@@ -93,16 +95,16 @@
     "score_semantics": "Interpretación contextual de un LLM (Mistral o Gemini) o, sin LLM, tono financiero de FinBERT; no efecto causal del precio.",
     "role": "Contexto actual y escenario experimental separado; no modifica la predicción XGBoost evaluada."
   },
-  "news_reading": "Sin sentimiento relevante disponible para contrastar la tendencia.",
+  "news_reading": "El tono de las noticias discrepa de la tendencia mensual: conviene revisar la evidencia antes de interpretar la señal. El lote todavía está incompleto.",
   "hybrid": {
     "version": "hybrid_scenario_v1",
     "status": "blocked",
     "experimental": true,
     "validated": false,
-    "generated_at": "2026-12-15T09:21:43.449461+00:00",
+    "generated_at": "2026-12-16T05:30:21.495918+00:00",
     "base_origin": "2026-11-30",
     "target_month": "2026-12-31",
-    "news_as_of": "2026-12-15T09:21:43.358252+00:00",
+    "news_as_of": "2026-12-16T05:30:21.446682+00:00",
     "metal": "gold",
     "baseline_probabilities": {
       "Bajista": 0.28441423177719116,
@@ -149,8 +151,8 @@
       "max_snapshot_age_hours": 24,
       "formula": "h=(1-a)*p+a*q; a=peso*(relevantes/5)*abs(sentimiento)",
       "neutral_probability": "Se conserva la probabilidad Neutral del modelo base.",
-      "relevant_articles": 0,
-      "mean_sentiment": null
+      "relevant_articles": 2,
+      "mean_sentiment": -1.0
     },
     "limitations": [
       "Escenario experimental con probabilidades orientativas: no fue entrenado ni validado temporalmente.",
@@ -160,6 +162,8 @@
       "Noticias recientes actualizan este escenario a su fecha de emisión; no modifican predicciones ni evaluaciones históricas.",
       "La mezcla no eleva la confianza de decisión ni cambia la señal o el riesgo base, incluso si cambia la tendencia mostrada."
     ],
-    "providers": []
+    "providers": [
+      "ministral-14b-2512"
+    ]
   }
 }
