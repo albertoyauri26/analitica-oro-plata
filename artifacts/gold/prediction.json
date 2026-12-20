@@ -1,6 +1,6 @@
 {
   "metal": "gold",
-  "generated_at": "2026-12-19T16:25:56.233905+00:00",
+  "generated_at": "2026-12-20T16:41:40.810262+00:00",
   "origin": "2026-11-30",
   "target_month": "2026-12-31",
   "source_price_month": "2026-10-31",
@@ -25,7 +25,7 @@
   "rules": "Heurística académica v1; no calibrada con pérdidas financieras.",
   "news_context": {
     "metal": "gold",
-    "as_of": "2026-12-19T16:25:56.171139+00:00",
+    "as_of": "2026-12-20T16:41:40.755295+00:00",
     "window_days": 31,
     "requested": 5,
     "selected": 5,
@@ -33,19 +33,37 @@
     "relevant": 2,
     "pending": 2,
     "missing_articles": 0,
-    "mean_sentiment": 0.050000000000000044,
+    "mean_sentiment": -0.09999999999999998,
     "tone": "Mixto / neutral",
     "news_ids": [
+      "dc668a780e0b35ce81e39dee0edd5cc960c03288a19b4e033db56cf94eb4c99c",
+      "ed1f4f32dbf79c6ccd82398ac1f23c30dbdba7468973c87fcdfa1b17fd157748",
       "c32d659925cd1ea4640533b72ec8616171a6a994ba5a75d3daf4a610c39670ea",
       "f9bd5b203c112a22ff2e5f9cd0143d3cc6f41f2f4addb22432b6121b833660fa",
-      "a67fc299b0b865a0fbfc0419ef0042de8810d81f8ff8eaadccd907797fe9455e",
-      "9e05fc722d45f39f9a74320ba8f006b370f9d33e5e3e1810fd9bb4688091d126",
-      "aea7040699a77b98d2feb9746e9c6d9d4ce14fe6c5d6782c69c57096db1e5e46"
+      "a67fc299b0b865a0fbfc0419ef0042de8810d81f8ff8eaadccd907797fe9455e"
     ],
     "providers": {
       "ministral-14b-2512": 3
     },
     "article_audit": [
+      {
+        "id": "dc668a780e0b35ce81e39dee0edd5cc960c03288a19b4e033db56cf94eb4c99c",
+        "published_at": "2026-12-19T22:35:39+00:00",
+        "fetched_at": "2026-12-20T16:41:29.632881+00:00",
+        "analyzed_at": "2026-12-20T16:41:34.785519+00:00",
+        "relevant": false,
+        "score": null,
+        "provider": "ministral-14b-2512"
+      },
+      {
+        "id": "ed1f4f32dbf79c6ccd82398ac1f23c30dbdba7468973c87fcdfa1b17fd157748",
+        "published_at": "2026-12-19T17:23:16+00:00",
+        "fetched_at": "2026-12-20T16:41:29.632881+00:00",
+        "analyzed_at": "2026-12-20T16:41:37.637831+00:00",
+        "relevant": true,
+        "score": -1.0,
+        "provider": "ministral-14b-2512"
+      },
       {
         "id": "c32d659925cd1ea4640533b72ec8616171a6a994ba5a75d3daf4a610c39670ea",
         "published_at": "2026-12-19T06:04:00+00:00",
@@ -72,24 +90,6 @@
         "relevant": null,
         "score": null,
         "provider": null
-      },
-      {
-        "id": "9e05fc722d45f39f9a74320ba8f006b370f9d33e5e3e1810fd9bb4688091d126",
-        "published_at": "2026-12-18T16:42:08+00:00",
-        "fetched_at": "2026-12-18T17:16:41.034267+00:00",
-        "analyzed_at": "2026-12-18T17:16:46.493806+00:00",
-        "relevant": true,
-        "score": -0.7,
-        "provider": "ministral-14b-2512"
-      },
-      {
-        "id": "aea7040699a77b98d2feb9746e9c6d9d4ce14fe6c5d6782c69c57096db1e5e46",
-        "published_at": "2026-12-18T15:08:34+00:00",
-        "fetched_at": "2026-12-18T17:16:41.034267+00:00",
-        "analyzed_at": "2026-12-18T17:16:48.913418+00:00",
-        "relevant": false,
-        "score": null,
-        "provider": "ministral-14b-2512"
       }
     ],
     "score_semantics": "Interpretación contextual de un LLM (Mistral o Gemini) o, sin LLM, tono financiero de FinBERT; no efecto causal del precio.",
@@ -101,10 +101,10 @@
     "status": "blocked",
     "experimental": true,
     "validated": false,
-    "generated_at": "2026-12-19T16:25:56.236004+00:00",
+    "generated_at": "2026-12-20T16:41:40.812812+00:00",
     "base_origin": "2026-11-30",
     "target_month": "2026-12-31",
-    "news_as_of": "2026-12-19T16:25:56.171139+00:00",
+    "news_as_of": "2026-12-20T16:41:40.755295+00:00",
     "metal": "gold",
     "baseline_probabilities": {
       "Bajista": 0.28441423177719116,
@@ -152,7 +152,7 @@
       "formula": "h=(1-a)*p+a*q; a=peso*(relevantes/5)*abs(sentimiento)",
       "neutral_probability": "Se conserva la probabilidad Neutral del modelo base.",
       "relevant_articles": 2,
-      "mean_sentiment": 0.050000000000000044
+      "mean_sentiment": -0.09999999999999998
     },
     "limitations": [
       "Escenario experimental con probabilidades orientativas: no fue entrenado ni validado temporalmente.",
