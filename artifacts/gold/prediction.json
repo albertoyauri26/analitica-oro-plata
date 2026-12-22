@@ -1,6 +1,6 @@
 {
   "metal": "gold",
-  "generated_at": "2026-12-21T20:42:43.323605+00:00",
+  "generated_at": "2026-12-22T18:40:01.981710+00:00",
   "origin": "2026-11-30",
   "target_month": "2026-12-31",
   "source_price_month": "2026-10-31",
@@ -25,67 +25,67 @@
   "rules": "Heurística académica v1; no calibrada con pérdidas financieras.",
   "news_context": {
     "metal": "gold",
-    "as_of": "2026-12-21T20:42:43.252020+00:00",
+    "as_of": "2026-12-22T18:40:01.903397+00:00",
     "window_days": 31,
     "requested": 5,
     "selected": 5,
-    "analyzed": 1,
+    "analyzed": 2,
     "relevant": 0,
-    "pending": 4,
+    "pending": 3,
     "missing_articles": 0,
     "mean_sentiment": null,
     "tone": "Sin dato",
     "news_ids": [
-      "f42f30b592319da34907a44ef5feb72c2265fb03312a3218d1e23111f0450223",
-      "d7109fcca42de30188989d672ebabd7981e66530cd66677457b5410337ea47db",
-      "7695a7128033693afccb50c3e12517bee90ff899844ddc237ac4d063f6a392a9",
-      "5d437ff5e9d0a903673b545470cd9bf53daa8748faa55d146345469e98000a09",
-      "71d5463c29a0a1b03c13a403eee46aa2174bf866082300ebef97199084bd7d49"
+      "9fe3b588055ecffb8672f74bb0b9f2ebe4ce5449ab3cef4fb22444b078fdd958",
+      "96c3a6461541235842aa30e848b4797bef761f5cb30267196202d12580ca916e",
+      "5830e961bb3e568afe5dcadd77e39a1e0fa6f7012cf69077723afc7b2ff8fa36",
+      "fc237c77fdb4c9baeae28994164d366cea7a58926412741e125ebc33122e4521",
+      "53f28a05e7e4129fd836b3cec8817ab2dc5e48cb6bfb7ec6edc429cc31b9d266"
     ],
     "providers": {
-      "ministral-14b-2512": 1
+      "ministral-14b-2512": 2
     },
     "article_audit": [
       {
-        "id": "f42f30b592319da34907a44ef5feb72c2265fb03312a3218d1e23111f0450223",
-        "published_at": "2026-12-21T19:09:00+00:00",
-        "fetched_at": "2026-12-21T20:42:32.565891+00:00",
-        "analyzed_at": "2026-12-21T20:42:37.198659+00:00",
+        "id": "9fe3b588055ecffb8672f74bb0b9f2ebe4ce5449ab3cef4fb22444b078fdd958",
+        "published_at": "2026-12-22T17:08:00+00:00",
+        "fetched_at": "2026-12-22T18:39:39.900072+00:00",
+        "analyzed_at": "2026-12-22T18:39:55.180945+00:00",
         "relevant": false,
         "score": null,
         "provider": "ministral-14b-2512"
       },
       {
-        "id": "d7109fcca42de30188989d672ebabd7981e66530cd66677457b5410337ea47db",
-        "published_at": "2026-12-21T18:05:15+00:00",
-        "fetched_at": "2026-12-21T20:42:32.565891+00:00",
+        "id": "96c3a6461541235842aa30e848b4797bef761f5cb30267196202d12580ca916e",
+        "published_at": "2026-12-22T16:39:00+00:00",
+        "fetched_at": "2026-12-22T18:39:39.900072+00:00",
+        "analyzed_at": "2026-12-22T18:39:58.479757+00:00",
+        "relevant": false,
+        "score": null,
+        "provider": "ministral-14b-2512"
+      },
+      {
+        "id": "5830e961bb3e568afe5dcadd77e39a1e0fa6f7012cf69077723afc7b2ff8fa36",
+        "published_at": "2026-12-22T15:41:38+00:00",
+        "fetched_at": "2026-12-22T18:39:39.900072+00:00",
         "analyzed_at": null,
         "relevant": null,
         "score": null,
         "provider": null
       },
       {
-        "id": "7695a7128033693afccb50c3e12517bee90ff899844ddc237ac4d063f6a392a9",
-        "published_at": "2026-12-21T17:15:05+00:00",
-        "fetched_at": "2026-12-21T20:42:32.565891+00:00",
+        "id": "fc237c77fdb4c9baeae28994164d366cea7a58926412741e125ebc33122e4521",
+        "published_at": "2026-12-22T15:38:36+00:00",
+        "fetched_at": "2026-12-22T18:39:39.900072+00:00",
         "analyzed_at": null,
         "relevant": null,
         "score": null,
         "provider": null
       },
       {
-        "id": "5d437ff5e9d0a903673b545470cd9bf53daa8748faa55d146345469e98000a09",
-        "published_at": "2026-12-21T16:53:00+00:00",
-        "fetched_at": "2026-12-21T20:42:32.565891+00:00",
-        "analyzed_at": null,
-        "relevant": null,
-        "score": null,
-        "provider": null
-      },
-      {
-        "id": "71d5463c29a0a1b03c13a403eee46aa2174bf866082300ebef97199084bd7d49",
-        "published_at": "2026-12-21T15:45:59+00:00",
-        "fetched_at": "2026-12-21T20:42:32.565891+00:00",
+        "id": "53f28a05e7e4129fd836b3cec8817ab2dc5e48cb6bfb7ec6edc429cc31b9d266",
+        "published_at": "2026-12-22T15:00:35+00:00",
+        "fetched_at": "2026-12-22T18:39:39.900072+00:00",
         "analyzed_at": null,
         "relevant": null,
         "score": null,
@@ -101,10 +101,10 @@
     "status": "blocked",
     "experimental": true,
     "validated": false,
-    "generated_at": "2026-12-21T20:42:43.326023+00:00",
+    "generated_at": "2026-12-22T18:40:01.984863+00:00",
     "base_origin": "2026-11-30",
     "target_month": "2026-12-31",
-    "news_as_of": "2026-12-21T20:42:43.252020+00:00",
+    "news_as_of": "2026-12-22T18:40:01.903397+00:00",
     "metal": "gold",
     "baseline_probabilities": {
       "Bajista": 0.28441423177719116,
