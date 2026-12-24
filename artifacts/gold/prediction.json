@@ -1,6 +1,6 @@
 {
   "metal": "gold",
-  "generated_at": "2026-12-23T18:34:51.995067+00:00",
+  "generated_at": "2026-12-24T18:13:08.520210+00:00",
   "origin": "2026-11-30",
   "target_month": "2026-12-31",
   "source_price_month": "2026-10-31",
@@ -25,67 +25,67 @@
   "rules": "Heurística académica v1; no calibrada con pérdidas financieras.",
   "news_context": {
     "metal": "gold",
-    "as_of": "2026-12-23T18:34:51.900763+00:00",
+    "as_of": "2026-12-24T18:13:08.462078+00:00",
     "window_days": 31,
     "requested": 5,
     "selected": 5,
-    "analyzed": 1,
-    "relevant": 0,
-    "pending": 4,
+    "analyzed": 3,
+    "relevant": 1,
+    "pending": 2,
     "missing_articles": 0,
-    "mean_sentiment": null,
-    "tone": "Sin dato",
+    "mean_sentiment": -0.7,
+    "tone": "Negativo",
     "news_ids": [
-      "dc17a5d51a85ca6dc3206085cb49d30591c9282857f5c77395367765dcdf0f54",
-      "668eb285aea981a50105144f28ad674f7165b2d4f397779f1ec920ee7110ed67",
-      "cfcc2a15b621c98092a74fbba2a9cda8aafea2e699d79f98e70c7b60d947209f",
-      "154139505934f3f7943d7f191e796905541c741c3abc87a69fa8b3cd4cf142b7",
-      "15dca0ceff0ab084edaa537936a86dc680a348b8827d11f47bdb776648f01bd1"
+      "c2fc7a73ffcef44a1e6e7f68276c690e3854f31217ad19afbe8a0242fc464245",
+      "551ce8c95474ad8fabfb6609870242c7e6ce1b7534b89d7488bfbc090eaac8ca",
+      "b4de4c9c17b092d63e7a04eddbc0a34e89b332ed359625515293b33e0ab39d14",
+      "94856a5fe1cf801f118d08639c891e4eded1d62f6aa19996db4108d1b7030c34",
+      "6a9374a01dcf8a9ca990489ba08705b0f5bea90fad2b8b26210ed48b2f2648e2"
     ],
     "providers": {
-      "ministral-14b-2512": 1
+      "ministral-14b-2512": 3
     },
     "article_audit": [
       {
-        "id": "dc17a5d51a85ca6dc3206085cb49d30591c9282857f5c77395367765dcdf0f54",
-        "published_at": "2026-12-23T17:09:00+00:00",
-        "fetched_at": "2026-12-23T18:34:34.172148+00:00",
-        "analyzed_at": "2026-12-23T18:34:48.857086+00:00",
+        "id": "c2fc7a73ffcef44a1e6e7f68276c690e3854f31217ad19afbe8a0242fc464245",
+        "published_at": "2026-12-24T17:08:00+00:00",
+        "fetched_at": "2026-12-24T18:12:52.332346+00:00",
+        "analyzed_at": "2026-12-24T18:12:56.634857+00:00",
         "relevant": false,
         "score": null,
         "provider": "ministral-14b-2512"
       },
       {
-        "id": "668eb285aea981a50105144f28ad674f7165b2d4f397779f1ec920ee7110ed67",
-        "published_at": "2026-12-23T16:00:00+00:00",
-        "fetched_at": "2026-12-23T18:34:34.172148+00:00",
+        "id": "551ce8c95474ad8fabfb6609870242c7e6ce1b7534b89d7488bfbc090eaac8ca",
+        "published_at": "2026-12-24T15:41:54+00:00",
+        "fetched_at": "2026-12-24T18:12:52.332346+00:00",
+        "analyzed_at": "2026-12-24T18:13:03.478238+00:00",
+        "relevant": true,
+        "score": -0.7,
+        "provider": "ministral-14b-2512"
+      },
+      {
+        "id": "b4de4c9c17b092d63e7a04eddbc0a34e89b332ed359625515293b33e0ab39d14",
+        "published_at": "2026-12-24T14:28:00+00:00",
+        "fetched_at": "2026-12-24T18:12:52.332346+00:00",
+        "analyzed_at": "2026-12-24T18:13:05.168507+00:00",
+        "relevant": false,
+        "score": null,
+        "provider": "ministral-14b-2512"
+      },
+      {
+        "id": "94856a5fe1cf801f118d08639c891e4eded1d62f6aa19996db4108d1b7030c34",
+        "published_at": "2026-12-24T14:15:42+00:00",
+        "fetched_at": "2026-12-24T18:12:52.332346+00:00",
         "analyzed_at": null,
         "relevant": null,
         "score": null,
         "provider": null
       },
       {
-        "id": "cfcc2a15b621c98092a74fbba2a9cda8aafea2e699d79f98e70c7b60d947209f",
-        "published_at": "2026-12-23T15:30:02+00:00",
-        "fetched_at": "2026-12-23T18:34:34.172148+00:00",
-        "analyzed_at": null,
-        "relevant": null,
-        "score": null,
-        "provider": null
-      },
-      {
-        "id": "154139505934f3f7943d7f191e796905541c741c3abc87a69fa8b3cd4cf142b7",
-        "published_at": "2026-12-23T15:03:39+00:00",
-        "fetched_at": "2026-12-23T18:34:34.172148+00:00",
-        "analyzed_at": null,
-        "relevant": null,
-        "score": null,
-        "provider": null
-      },
-      {
-        "id": "15dca0ceff0ab084edaa537936a86dc680a348b8827d11f47bdb776648f01bd1",
-        "published_at": "2026-12-23T15:00:23+00:00",
-        "fetched_at": "2026-12-23T18:34:34.172148+00:00",
+        "id": "6a9374a01dcf8a9ca990489ba08705b0f5bea90fad2b8b26210ed48b2f2648e2",
+        "published_at": "2026-12-24T06:38:11+00:00",
+        "fetched_at": "2026-12-24T18:12:52.332346+00:00",
         "analyzed_at": null,
         "relevant": null,
         "score": null,
@@ -95,16 +95,16 @@
     "score_semantics": "Interpretación contextual de un LLM (Mistral o Gemini) o, sin LLM, tono financiero de FinBERT; no efecto causal del precio.",
     "role": "Contexto actual y escenario experimental separado; no modifica la predicción XGBoost evaluada."
   },
-  "news_reading": "Sin sentimiento relevante disponible para contrastar la tendencia.",
+  "news_reading": "El tono de las noticias discrepa de la tendencia mensual: conviene revisar la evidencia antes de interpretar la señal. El lote todavía está incompleto.",
   "hybrid": {
     "version": "hybrid_scenario_v1",
     "status": "blocked",
     "experimental": true,
     "validated": false,
-    "generated_at": "2026-12-23T18:34:51.998549+00:00",
+    "generated_at": "2026-12-24T18:13:08.522780+00:00",
     "base_origin": "2026-11-30",
     "target_month": "2026-12-31",
-    "news_as_of": "2026-12-23T18:34:51.900763+00:00",
+    "news_as_of": "2026-12-24T18:13:08.462078+00:00",
     "metal": "gold",
     "baseline_probabilities": {
       "Bajista": 0.28441423177719116,
@@ -151,8 +151,8 @@
       "max_snapshot_age_hours": 24,
       "formula": "h=(1-a)*p+a*q; a=peso*(relevantes/5)*abs(sentimiento)",
       "neutral_probability": "Se conserva la probabilidad Neutral del modelo base.",
-      "relevant_articles": 0,
-      "mean_sentiment": null
+      "relevant_articles": 1,
+      "mean_sentiment": -0.7
     },
     "limitations": [
       "Escenario experimental con probabilidades orientativas: no fue entrenado ni validado temporalmente.",
